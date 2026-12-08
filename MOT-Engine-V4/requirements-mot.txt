@@ -1,0 +1,11 @@
+# MOT (Mathematical Operations Thinker) dependencies
+# These packages are already present in the AE environment.
+# Listed here for documentation and for environments that start from a clean slate.
+
+sympy>=1.12
+numpy>=1.26
+scipy>=1.11
+pytest>=8.0
+
+# Optional but used by stats module
+# statsmodels is available but not required for core MOT functionality.
